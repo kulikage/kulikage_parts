@@ -1,0 +1,40 @@
+Find parts for your car|Trouvez vos pièces|Teile für Ihr Fahrzeug|Piese pentru mașina ta|Dobierz części|Trova i ricambi
+Make|Marque|Marke|Marcă|Marka|Marca
+Model|Modèle|Modell|Model|Model|Modello
+Engine|Moteur|Motor|Motor|Silnik|Motore
+Show matching parts|Voir les pièces|Teile anzeigen|Vezi piesele|Pokaż części|Mostra ricambi
+or search by part number|ou par référence|oder nach Teilenummer suchen|sau caută după cod|lub wyszukaj po numerze|oppure cerca per codice
+OEM or part number|Référence OEM ou article|OEM- oder Teilenummer|Cod OEM sau piesă|Numer OEM lub części|Codice OEM o ricambio
+Search by part number|Chercher|Suchen|Caută|Szukaj|Cerca
+Shop by vehicle|Véhicule|Fahrzeug|Vehicul|Pojazd|Veicolo
+Seal kits|Kits de joints|Dichtsätze|Kituri de etanșare|Zestawy uszczelek|Kit guarnizioni
+Quote|Devis|Anfrage|Ofertă|Wycena|Preventivo
+Trade|Pros|Handel|Distribuitori|Hurt|Rivenditori
+Fixes for known weak spots. Upgrades the factory left out.|Des joints pour les raccords de suralimentation.|Dichtungen für Ladeluftleitungen.|Garnituri pentru conductele de supraalimentare.|Uszczelki przewodów doładowania.|Guarnizioni per i tubi di sovralimentazione.
+Match your diesel engine to the diagram before ordering.|Comparez les raccords de votre diesel au schéma avant de commander.|Vergleichen Sie vor der Bestellung Ihre Anschlüsse mit der Zeichnung.|Verifică racordurile pe schemă înainte de comandă.|Przed zamówieniem porównaj złącza ze schematem.|Confronta i raccordi con lo schema prima di ordinare.
+Intercooler seal kit|Kit de joints d’intercooler|Ladeluftkühler-Dichtsatz|Kit garnituri intercooler|Zestaw uszczelek intercoolera|Kit guarnizioni intercooler
+silicone seals|joints en silicone|Silikondichtungen|garnituri din silicon|uszczelki silikonowe|guarnizioni in silicone
+Request a quote|Demander un devis|Angebot anfordern|Cere o ofertă|Poproś o wycenę|Richiedi preventivo
+Select a number to identify a seal in this kit.|Sélectionnez un numéro pour repérer le joint.|Nummer wählen und Dichtung finden.|Alege un număr pentru a identifica garnitura.|Wybierz numer, aby znaleźć uszczelkę.|Scegli un numero per individuare la guarnizione.
+Position|Emplacement|Position|Poziție|Pozycja|Posizione
+Enlarge diagram|Agrandir le schéma|Zeichnung vergrößern|Mărește schema|Powiększ schemat|Ingrandisci lo schema
+We confirm compatibility, stock and shipping by email before payment. Send a connector photo if unsure.|Nous confirmons la compatibilité, le stock et les frais de port par e-mail avant paiement. En cas de doute, envoyez une photo du raccord.|Wir bestätigen Passform, Verfügbarkeit und Versandkosten vor der Zahlung per E-Mail. Bei Fragen senden Sie ein Foto des Anschlusses.|Confirmăm compatibilitatea, stocul și transportul prin e-mail înainte de plată. Dacă ai dubii, trimite o poză cu racordul.|Przed płatnością potwierdzimy dopasowanie, dostępność i koszt wysyłki e-mailem. W razie wątpliwości wyślij zdjęcie złącza.|Confermiamo compatibilità, disponibilità e spese di spedizione via email prima del pagamento. In caso di dubbi invia una foto del raccordo.
+Name|Nom|Name|Nume|Imię i nazwisko|Nome
+Country|Pays|Land|Țară|Kraj|Paese
+Product|Produit|Produkt|Produs|Produkt|Prodotto
+Quantity|Quantité|Menge|Cantitate|Ilość|Quantità
+Vehicle / engine / VIN|Véhicule / moteur / VIN|Fahrzeug / Motor / FIN|Vehicul / motor / VIN|Pojazd / silnik / VIN|Veicolo / motore / VIN
+optional|facultatif|optional|opțional|opcjonalnie|facoltativo
+Company|Entreprise|Firma|Firmă|Firma|Azienda
+Message|Message|Nachricht|Mesaj|Wiadomość|Messaggio
+Send request|Envoyer|Anfrage senden|Trimite|Wyślij|Invia
+Trade account (workshop or parts store)|Compte professionnel|Gewerbliche Anfrage|Cont profesional|Konto firmowe|Cliente professionale
+Shipping & returns|Livraison et retours|Versand und Rückgabe|Livrare și retur|Wysyłka i zwroty|Spedizioni e resi
+Kits supplied|Kits livrés|Gelieferte Sätze|Kituri livrate|Dostarczone zestawy|Kit forniti
+Countries|Pays|Länder|Țări|Kraje|Paesi
+Since|Depuis|Seit|Din|Od|Dal
+No match. Ask us|Aucun résultat. Contactez-nous|Kein Treffer. Anfragen|Niciun rezultat. Contact|Brak wyników. Napisz|Nessun risultato. Contattaci
+Thank you|Merci|Vielen Dank|Mulțumim|Dziękujemy|Grazie
+By request|Sur demande|Auf Anfrage|La cerere|Na zapytanie|Su richiesta
+Catalogue|Catalogue|Katalog|Catalog|Katalog|Catalogo
+Example of our seals|Exemple de joints|Beispiel unserer Dichtungen|Exemplu de garnituri|Przykład uszczelek|Esempio di guarnizioni
