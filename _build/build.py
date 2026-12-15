@@ -132,7 +132,7 @@ for i,lang in enumerate(languages):
     <div class="container catalog section-tight"><a class="card stack upgrade-tile" id="upgrade" data-upgrade="{sku}" data-cars="{cars_json}" data-engine="{short}" data-oem="DC2746" href="{path(slug)}"><img loading="lazy" src="{cover}" alt="{installed}"><div class="stack"><span class="eyebrow">UPGRADE</span><h2>{label} →</h2><p>{vehicle}</p><strong>{ask}</strong></div></a>
     <section class="card card-pad stack" id="how"><span class="eyebrow">Kulikage Parts</span><h2>Engineering</h2><a href="guides.html">Owner guides (EN) →</a><a href="story.html">Our story &amp; field notes (EN) →</a><a href="product-equinox-intake.html">R&amp;D Lab · Chevrolet (EN) →</a></section>
     <section class="card card-pad stack" id="trade"><span class="eyebrow">B2B</span><h2>{t('Trade')}</h2><a href="{order}?trade=1">10+ · {ask} →</a><a href="assets/WholesalePilotCatalog.pdf">{t('Catalogue')} (PDF · EN)</a></section></div>
-    <section class="container section-tight" lang="en"><div class="guide-banner stack"><span class="eyebrow">Owner guides · English</span><h2>What changes after a boost leak repair?</h2><p>Find out when a seal can save a pipe assembly and compare diesel use before and after a repair.</p><div class="hero-links"><a href="seal-or-pipe.html">Seal or pipe? →</a><a href="diesel-fuel-savings.html#estimate">Fuel &amp; CO₂ calculator →</a><a href="guides.html">All guides →</a></div></div></section>""",{'@context':'https://schema.org','@type':'Organization','name':'Kulikage Parts','legalName':'Kulicage Dynamics LLC','email':mail,'url':base,'telephone':number})
+    <section class="container section-tight" lang="en"><div class="guide-banner stack"><span class="eyebrow">Owner guides · English</span><h2>What changes after a boost leak repair?</h2><p>Find out when a seal can save a pipe assembly and compare diesel use before and after a repair.</p><div class="hero-links"><a href="duster-field-log.html">The first Duster repair →</a><a href="diesel-fuel-savings.html#estimate">Fuel &amp; CO₂ calculator →</a><a href="guides.html">All guides →</a></div></div></section>""",{'@context':'https://schema.org','@type':'Organization','name':'Kulikage Parts','legalName':'Kulicage Dynamics LLC','email':mail,'url':base,'telephone':number})
 lang='en'
 words={r[0]:r[0] for r in rows}
 p=kits[0]
@@ -143,7 +143,7 @@ page('vehicle-dacia-duster-ii-k9k-858','Dacia Duster II · K9K 858','Compare cha
 <div class="stack info"><h2>Charge-air repair</h2>
 <a class="part" href="{path(other(p))}?car=Dacia+Duster+II"><strong>5 seals · positions 1–5</strong>{p['sku']} →</a>
 <a class="part" href="order.html?sku=SET-K9K858&amp;car=Dacia+Duster+II"><strong>5 seals + 4 clips</strong>SET-K9K858 →</a>
-<section id="clips" class="stack"><h2>Retaining clips</h2><img src="assets/clip.jpg" alt="Example retaining clip" width="120"><p>Reference shape only. Letters identify clips in this list. Numbers in the drawing identify seals. Send a photo to check the clip shape and model year.</p>{clips_html}</section>
+<section id="clips" class="stack"><h2>Retaining clips</h2><img src="assets/clip.jpg" alt="Example retaining clip" width="120"><p>Reference shape only. Letters identify clips in this list. Numbers in the drawing identify seals. Send a photo to check the clip shape and model year.</p><a href="duster-retaining-clip.html">Why a pipe can come loose →</a>{clips_html}</section>
 <section id="upgrade-parts" class="card card-pad stack"><span class="eyebrow">Upgrade</span><h2>Cruise control retrofit kit</h2><a href="product-duster-cruise-control.html?car=Dacia+Duster+II"><img class="cruise-thumb" src="{cover}" alt="Cruise control stalk installed in a Renault Duster"></a><p>Designed for Renault Duster 2021–2024. Please confirm Dacia compatibility before ordering.</p><a href="product-duster-cruise-control.html?car=Dacia+Duster+II">View kit and check fitment →</a></section></div></div></div>""",local=False)
 def article(slug,title,desc,content,hide=False):
     page(slug,title,desc,f'<article class="container prose stack product"><span class="eyebrow">Kulikage Parts / Charlotte, NC</span><h1>{title}</h1><p class="lead">{desc}</p>{content}</article>',local=False,hide=hide)
@@ -161,7 +161,7 @@ article('privacy','Privacy','Updated 15 December 2026 · Kulicage Dynamics LLC, 
 article('story','From a leaking joint to five seal kits','The first question was simple. Could a worn seal be replaced without buying a complete charge-air pipe?',f"""
 <img class="sample" src="{photo}" alt="Blue silicone seals">
 <h2>Development began in 2018</h2><p>We measured original connections, tried different materials and adjusted the seal profiles using feedback from owners and workshops. Today we supply labelled silicone seals with a drawing that matches each seal to its position.</p>
-<h2>Approximately 3,000 kits supplied</h2><p>Our estimate through November 2026 covers shipments to more than ten countries, including France, Germany, Romania, Italy, Poland, Ireland, Greece and the UK.</p>
+<a href="duster-field-log.html">Read the 2018–2019 Duster field log →</a><h2>Approximately 3,000 kits supplied</h2><p>Our estimate through November 2026 covers shipments to more than ten countries, including France, Germany, Romania, Italy, Poland, Ireland, Greece and the UK.</p>
 <h2>Field note · Oil around a joint</h2><p>An owner asked about oil in the intercooler pipes. A thin film inside a pipe can come from crankcase vapour. A wet joint alone does not establish the cause of a fault. We asked for the fault code and photos of the affected connections before recommending a kit. The seals address leakage at those joints. They do not prevent oil mist entering the intake.</p>
 <h2>Share your experience</h2><p>Tell us the engine code, kit number, mileage and what you observed before and after fitting. We ask permission before sharing a report.</p><a class="btn btn-dark" href="mailto:{mail}?subject=Kit%20feedback">Send a field report</a>""")
 article('product-equinox-intake','R&D Lab · Chevrolet intake','An exploratory intake housing project for the 2018 Equinox. No product is offered for sale.',"""
@@ -174,14 +174,16 @@ guide_cards=[]
 for index,entry in enumerate(read('guides.txt').strip().split('\n---\n'),1):
     fields,copy=entry.split('\n',1)
     slug,topic,title,lead,image,link,action=fields.split('|')
+    alt={'duster-field-log':'Oily patch around the charge-air connection on a 2016 Duster','duster-retaining-clip':'Retainer at the throttle body pipe connection','duster-ii-early-wear':'Contact marks on the exposed Duster II connection','oil-at-intercooler':'Darker area where the pipe enters the connector'}.get(slug,'')
     guide_cards.append(f"""<a class="kit card" href="{slug}.html"><img src="{image}" alt="" loading="lazy"><div class="stack"><span class="eyebrow">{index:02} / {topic}</span><h2>{escape(title)}</h2><p>{escape(lead)}</p><strong>Read guide →</strong></div></a>""")
     schema={'@context':'https://schema.org','@type':'Article','headline':title,'description':lead,'inLanguage':'en','author':{'@type':'Organization','name':'Kulikage Parts'},'image':base+image,'url':base+slug+'.html'}
     page(slug,title,lead,f"""<article class="container prose stack product guide"><a href="guides.html">← Owner guides</a>
     <span class="eyebrow">{topic}</span><h1>{escape(title)}</h1><p class="lead">{escape(lead)}</p>
-    <img class="guide-img" alt="" src="{image}">{copy}
+    <img class="guide-img" alt="{alt}" src="{image}">{copy}
     <a class="btn btn-primary" href="{link}">{action} →</a><a href="guides.html">Browse all guides →</a></article>""",schema,local=False,preview=image)
 page('guides','Owner guides','Intercooler seals, oil mist, underboost, diesel consumption and Duster cruise control.',
-    f"""<section class="container product"><span class="eyebrow">Kulikage Parts / Field notes</span><h1>Owner guides</h1><p class="lead">Start with the symptom you see or the upgrade you’re considering.</p>
+    f"""<section class="container product"><span class="eyebrow">Kulikage Parts / Field notes</span><h1>Owner guides</h1><p class="lead">Two diesel Dusters, four years of field notes and practical guides for owners.</p>
+    <div class="hero-links"><a href="oil-at-intercooler.html">Oil at a joint →</a><a href="p0299-underboost.html">P0299 →</a><a href="diesel-fuel-savings.html#estimate">Fuel calculator →</a><a href="duster-cruise-guide.html">Cruise control →</a></div>
     <div class="catalog guides">{''.join(guide_cards)}</div></section>""",local=False)
 
 Path('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>')

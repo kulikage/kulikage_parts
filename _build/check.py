@@ -42,8 +42,8 @@ for name,doc in pages.items():
     assert schema['image'][0]==target.xpath('//meta[@property="og:image"]/@content')[0]
     assert '14484516839' in target.xpath('//a[@data-chat]/@href')[0]
 print('Cruise pages OK')
-guides=pages['guides.html'].xpath('//main//a/@href')
-assert len(set(guides))==5
+guides=pages['guides.html'].xpath('//main//a[contains(@class,"kit")]/@href')
+assert len(set(guides))==8
 for guide in guides:
     assert guide in Path('sitemap.xml').read_text()
     assert pages[guide].xpath('//article//h2')

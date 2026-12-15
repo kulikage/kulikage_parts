@@ -1,7 +1,42 @@
+duster-field-log|Field notes · 2018–2019|How one oily joint led to a five-seal kit|The first clue was a dark crescent on a dusty pipe. Over the next 17 months, I went from investigating one connection to checking the entire charge-air path.|assets/img/field-first-trace.jpg|product-k9k-858-seal-kit.html|See the five positions on the K9K 858
+<p class="photo-note">April 2018 · The first trace on my 2016 Renault Duster 1.5 dCi, a 109 hp manual 4×4.</p>
+<h2>29 April 2018 · 19,000 km</h2>
+<p>I had noticed a hesitation under acceleration around the time I spotted oil at the connection between the turbo and intercooler. The dealer had seen similar marks on another Duster. What caught my attention was the movement at the pipe end and the uneven contact marks on the original seal.</p>
+<p>I did not have a pressure reading to connect the hesitation to that joint. I did have something I could photograph and check again later.</p>
+<figure><img src="assets/img/field-joint-detail.jpg" alt="Dark band around the pipe where it enters the connector" loading="lazy"><figcaption>A closer view of the same connection later in April. The dust made the boundary of the wet area easy to see.</figcaption></figure>
+<h2>September 2018 · The first road trial</h2>
+<p>On 10 September, I had a prototype ready. By 29 September, I had checked how it held up to heat and engine oil. It kept its shape and elasticity, but fitting the joint took more effort than I wanted. Other owners later reported similar difficulty. Their feedback prompted another revision.</p>
+<aside><strong>9 April 2019 · 29,500 km on the odometer</strong><p>My follow-up entry recorded dry connections. That observation is the result I can stand behind. I had not measured a change in power or fuel consumption on that car.</p></aside>
+<h2>August and September 2019 · Beyond one joint</h2>
+<p>By 7 August, at 36,000 km, I had fitted a complete set. The car felt more responsive to me. The more useful result for other owners was a list of the five places to check, documented on 24 September at 36,800 km.</p>
+<ol><li>Turbocharger outlet</li><li>Intermediate pipe connection above the valve cover</li><li>Intercooler inlet</li><li>Intercooler outlet</li><li>Throttle body connection</li></ol>
+<p>These are the points along the airflow path. Use the <a href="product-k9k-858-seal-kit.html#install">kit diagram</a> for the actual seal numbers. The 2018 prototypes were early development parts. Current kits have their own specifications.</p>
+<p class="small-note">Nikolai Kulikov · Adapted from my Duster log entries of 29 April, 10 and 29 September 2018, and 9 April, 7 August and 24 September 2019.</p>
+---
+duster-retaining-clip|Field notes · June 2019|Why a Duster charge-air pipe can come loose|If the pipe moves at the throttle body, check the retaining hardware as well as the seal. Each has a different job.|assets/img/field-retainer.jpg|vehicle-dacia-duster-ii-k9k-858.html#clips|Compare retaining clip positions
+<p class="photo-note">The metal pipe end and its retainer at the throttle body, photographed in June 2019.</p>
+<p>In June 2019, owners were describing a particularly frustrating failure. A connection that had stayed together for thousands of kilometres could suddenly separate on a trip. The broken part was a small retaining clip.</p>
+<h2>What repeated movement can leave behind</h2>
+<p>In the cases I reviewed, the wear was concentrated where the pipe end met the retainer. My working explanation was that repeated movement under engine vibration was wearing the parts against one another. A worn joint may also have damage on the surface the clip engages.</p>
+<h2>What to ask the workshop</h2>
+<dl><dt>Is the joint secure but leaking?</dt><dd>Have the sealing surfaces and ring checked. A new clip alone will not close a leak past the seal.</dd><dt>Has the clip broken or worn through?</dt><dd>Ask whether the pipe end and the mating connector can still retain a replacement. Damage to either side can change the repair.</dd><dt>Which retainer is fitted?</dt><dd>My notes distinguish the throttle body connection from the intermediate connection above the valve cover. Later cars also used a different retainer. Send a wide view and a close-up before choosing one.</dd></dl>
+<p>A clip from a similar-looking connection can be the wrong part. If the pipe has separated or cannot be secured, arrange a professional repair before driving.</p>
+<p class="small-note">Nikolai Kulikov · Workshop observations recorded 21 June 2019, at 32,500 km on my first Duster. The reports of broken clips came from other owners.</p>
+---
+duster-ii-early-wear|Field notes · December 2021|What I saw on a Duster II at 3,500 km|When I moved to a second-generation Duster, I looked for the marks I remembered from my first diesel. They were already visible.|assets/img/field-duster-ii-wear.jpg|index.html#finder-card|Find parts for your Duster
+<p class="photo-note">8 December 2021 · The exposed connection on my 2021 Renault Duster II 1.5 dCi.</p>
+<h2>A different car, a familiar mark</h2>
+<p>On my <a href="duster-field-log.html">2016 Duster</a>, an oily patch had first drawn my attention to the pipework. On the 2021 car, I noticed rubbing marks at several connections while the odometer still read just 3,500 km. The bright contact band in the photograph is what I was looking at.</p>
+<p>I changed the seals and found that the pipes felt secure afterwards. That was an immediate observation on one vehicle. I did not record a pressure test or a long-term wear measurement at that point.</p>
+<h2>Should every Duster get new rings at 3,500 km?</h2>
+<p>No. The mileage describes when I looked. In the discussion, other owners reported no concern at much higher mileages. An inspection is more useful than a replacement schedule based on one car.</p>
+<p>If you have a new vehicle under warranty, photograph the affected joint and ask the dealer to document the condition before modifying anything. A workshop can check for actual air loss, inspect the retaining clip and compare the connector with the correct engine diagram.</p>
+<p class="small-note">Nikolai Kulikov · Based on my 8 December 2021 vehicle log and the owner discussion that followed.</p>
+---
 seal-or-pipe|Repair decisions|When is a new intercooler seal enough?|A new ring can save a complete pipe assembly when the leak is at the joint and the connector is still sound.|assets/blue_seal_rings.jpg|index.html#finder-card|Find a seal kit
-<p>Imagine two Dusters with the same oily mark around the lower intercooler connection. One has a worn seal in an intact connector. The other has a cracked pipe end. A new ring can solve the first problem. The second car needs the damaged part repaired or replaced.</p>
+<p>In my <a href="duster-field-log.html">first Duster log</a>, the repair began with a single oily connection. To see why the same symptom can call for different parts, imagine two Dusters with the same oily mark around the lower intercooler connection. One has a worn seal in an intact connector. The other has a cracked pipe end. A new ring can solve the first problem. The second car needs the damaged part repaired or replaced.</p>
 <h2>Three parts of the joint do different jobs</h2>
-<p>The pipe carries compressed air. The seal closes the gap between the two mating surfaces. The retaining clip keeps the connection together. A new seal cannot hold a loose pipe in place, and a new clip cannot close a gap left by a damaged ring.</p>
+<p>The pipe carries compressed air. The seal closes the gap between the two mating surfaces. The retaining clip keeps the connection together. <a href="duster-retaining-clip.html">A worn retaining clip</a> needs its own inspection. A new seal cannot hold a loose pipe in place, and a new clip cannot close a gap left by a damaged ring.</p>
 <h2>What did the workshop find?</h2>
 <dl><dt>The joint leaks, but the pipe and retaining features are intact</dt><dd>A replacement seal is a reasonable option. You keep the serviceable pipe and replace only the worn component.</dd>
 <dt>The connector moves or the clip is damaged</dt><dd>Ask the workshop to check both the clip and the features it locks into. A new clip only helps if the connector can hold it.</dd>
@@ -10,7 +45,8 @@ seal-or-pipe|Repair decisions|When is a new intercooler seal enough?|A new ring 
 <p>Ask the workshop to recheck the joint for leakage and compare boost under similar conditions. If the leak caused sluggish acceleration, normal response may return. Fuel use can also change, but a leak-free joint is the first result to verify.</p>
 <p><a href="diesel-fuel-savings.html">Compare fuel use before and after repair →</a></p>
 ---
-oil-at-intercooler|Owner question|Why is there oil around my intercooler pipe?|Where the oil appears matters. A thin film inside a pipe and a wet trail outside a connector tell different stories.|assets/858.jpg|order.html?sku=CUSTOM|Ask about a connection
+oil-at-intercooler|Owner question|Why is there oil around my intercooler pipe?|Where the oil appears matters. A thin film inside a pipe and a wet trail outside a connector tell different stories.|assets/img/field-joint-detail.jpg|order.html?sku=CUSTOM|Ask about a connection
+<p class="photo-note">My 2016 Duster in April 2018. The darker patch sits right at the edge of the connector. <a href="duster-field-log.html">Read the original repair story →</a></p>
 <p>An owner contacted us about oil in the intercooler pipes. Before recommending a kit, we asked for a photo of the affected area and the exact fault code. The first question was where the oil had collected.</p>
 <h2>A thin film inside</h2>
 <p>Crankcase ventilation can carry a small amount of oil mist into the intake. Some of it settles on the inside of the pipes. A light film alone does not establish that the turbocharger has failed or that a seal needs replacing.</p>
@@ -24,6 +60,7 @@ p0299-underboost|Diagnosis|P0299 on a diesel engine: where is the boost going?|A
 <p>Some owners first notice a loss of pulling power on a familiar hill. The car may feel normal around town. Under greater load, a leak in the charge-air path can become more apparent.</p>
 <h2>What the code means</h2>
 <p>P0299 indicates underboost. The engine controller expected more boost than it detected under the relevant operating conditions. A leak between the turbocharger and intake is one explanation. Boost control or pressure sensing can also be involved.</p>
+<aside><strong>What our first Duster log actually recorded</strong><p>In April 2018, we observed hesitation and a damp joint. No P0299 reading or pressure comparison was documented in that entry. That <a href="duster-field-log.html">field observation</a> illustrates why symptoms and diagnostic readings should be recorded separately.</p></aside>
 <h2>Before authorising a replacement</h2>
 <p>Keep the complete fault report and note when the symptom appeared. Ask the workshop whether the requested and actual boost readings differed, and whether it found a leak at a particular connection, hose or intercooler.</p>
 <p>If a joint leaks, <a href="seal-or-pipe.html">check which part of the joint needs attention</a>. If the air path is tight, further diagnosis of control and sensing is more useful than ordering seals on the strength of the code alone.</p>
@@ -41,6 +78,9 @@ diesel-fuel-savings|Fuel &amp; emissions|Can replacing intercooler seals save di
 <div class="fuel-grid"><label>Annual km<input class="input" type="number" min="0" max="1000000" step="any" value="15000" required></label><label>Before · L/100 km<input class="input" type="number" min="0.01" max="100" step="any" value="6.4" required></label><label>After · L/100 km<input class="input" type="number" min="0" max="100" step="any" value="6.1" required></label></div>
 <output aria-live="polite">45 L less diesel · about 121 kg less tailpipe CO₂ per year</output>
 <small>Annual litres = distance × (before − after) ÷ 100. We use approximately 2.69 kg of CO₂ per litre of diesel, based on the <a href="https://www.eia.gov/environment/emissions/co2_vol_mass.php">US EIA combustion factor</a> of 10.19 kg per US gallon. This comparison excludes fuel production and cannot isolate the effect of a single repair.</small></section>
+<h2>What owners reported</h2>
+<p>In a December 2021 discussion I described a possible increase of 0.3–0.5 L/100 km with a leak. One owner also reported less visible oil mist and lower consumption after replacing two seals. The discussion included no matched fuel logs. These accounts explain why we suggest keeping records.</p>
+<p>At 15,000 km a year, a difference of 0.3 L/100 km works out to 45 litres. A difference of 0.5 works out to 75 litres. These are examples for the calculator, not a forecast for your car.</p>
 <h2>Where did the 15% figure come from?</h2>
 <p>Our 2025 post used an improvement of up to 15% reported by customers. We have no controlled trial establishing a typical saving. A vehicle with a minor leak may show little or no measurable change.</p>
 <aside><strong>How we calculated the original example</strong><p>At 15,000 km and 6.4 L/100 km, one vehicle uses 960 litres a year. At an assumed 15% reduction, the difference would be 144 litres. Applying that same assumption to 2,000 vehicles gives 288,000 litres a year. This was a scenario. We did not measure fuel use across that fleet.</p></aside>
@@ -49,6 +89,10 @@ diesel-fuel-savings|Fuel &amp; emissions|Can replacing intercooler seals save di
 ---
 duster-cruise-guide|Duster upgrades|Will a cruise control retrofit work on my Duster?|Two cars can have the same steering column and different requirements for cruise control activation.|assets/img/cruise-installed.webp|product-duster-cruise-control.html|View the retrofit kit
 <p>The photo shows the additional control below the left steering-column stalk. It answers a practical question about where the controls sit. The next question is whether the vehicle electronics support the retrofit.</p>
+<h2>Why I chose a separate stalk</h2>
+<p>My 2021 Duster II Life had neither cruise control nor a speed limiter. Adding steering-wheel buttons would have meant changing several other components on my trim level. I wanted both functions within reach while keeping the original steering wheel.</p>
+<figure><img src="assets/img/field-cruise-cabin.jpg" alt="View from the driver’s seat showing the additional control below the left stalk" loading="lazy"><figcaption>My 2021 Duster II Life · Driver’s view, July 2022.</figcaption></figure>
+<p>On 24 July 2022, at 11,000 km, I recorded both cruise control and the speed limiter working on that diesel Duster. Cruise control maintains a selected speed. The limiter lets the driver vary speed with the accelerator up to a chosen limit. Availability depends on the individual car.</p>
 <h2>Diesel and petrol versions</h2>
 <p>The Kulikage kit was developed for the diesel Renault Duster in the 2021–2024 range. A workshop must also activate the function in software. Fitting the stalk alone does not complete the job.</p>
 <p>Some petrol versions can use the kit, but activation and button behaviour can differ. For a Dacia Duster, another model year or a vehicle imported from a different market, ask for an individual check before buying.</p>
