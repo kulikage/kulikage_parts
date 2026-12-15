@@ -11,7 +11,9 @@ languages='en fr de ro pl it'.split()
 rows=[x.split('|') for x in read('copy.txt').splitlines()]
 assert all(len(x)==6 for x in rows)
 base='https://kulikage.parts/'
-wa='https://wa.me/14242445386'
+phone='+1 448 451 6839'
+number=phone.replace(' ','')
+wa='https://wa.me/'+number[1:]
 mail='sales@kulikage.parts'
 photo='assets/blue_seal_rings.jpg'
 urls=[]
@@ -28,7 +30,7 @@ def page(name,title,desc,body,data=None,local=True,hide=False):
     header=translate(read('header.tpl')).replace('href="#','href="index.html#').replace('index.html',path('index')).replace('order.html',path('order')).replace('@LANGS',langs)
     if name!='order': header=re.sub('<label class="sr-only" for="region".*?</select>','',header,flags=re.S)
     foot=f"""<footer class="site-footer"><div class="container footer-grid">
-    <div><strong class="footer-brand">Kulikage Parts</strong>Kulicage Dynamics LLC<br>Charlotte, NC, USA<a href="mailto:{mail}">{mail}</a><a href="{wa}">WhatsApp +1 424 244 5386</a></div>
+    <div><strong class="footer-brand">Kulikage Parts</strong>Kulicage Dynamics LLC<br>Charlotte, NC, USA<a href="mailto:{mail}">{mail}</a><a href="{wa}">WhatsApp {phone}</a></div>
     <div><strong>{t('Catalogue')}</strong><a href="{path('index')}#fix">{t('Seal kits')}</a><a href="{path('order')}?trade=1">{t('Trade')}</a><a href="assets/WholesalePilotCatalog.pdf">PDF · {t('Catalogue')} (EN)</a></div>
     <div><strong>Support · EN</strong><a href="shipping.html">{t('Shipping & returns')}</a><a href="story.html">Our story &amp; field notes</a><a href="product-equinox-intake.html">R&amp;D Lab</a><a href="privacy.html">Privacy</a></div></div></footer>"""
     schema=json.dumps(data,ensure_ascii=False) if data else ''
@@ -93,7 +95,7 @@ for i,lang in enumerate(languages):
         <p>{confirm}</p><a id="shipping" href="shipping.html">{t('Shipping & returns')} (EN) →</a></div></article></div></div>""",schema)
     options+=''.join(f'<option value="{k}">{v}</option>' for k,v in extra.items())
     form=translate(read('order.tpl')).replace('@OPTIONS',options).replace('data-ajax',f'data-ajax data-ok="{t("Thank you")} ✓"')
-    page('order',ask,confirm,f"""<div class="container product"><div class="pdp"><div class="stack info"><h1>{ask}</h1><p>{confirm}</p><a href="{wa}">WhatsApp · +1 424 244 5386</a><a href="mailto:{mail}">{mail}</a><a href="shipping.html">{t('Shipping & returns')} (EN)</a><hr><h2>{t('Trade')}</h2><p>10 / 30 / 100+ · {t('Seal kits')}</p><a href="assets/WholesalePilotCatalog.pdf">{t('Catalogue')} (PDF · EN)</a></div>{form}</div></div>""",hide=True)
+    page('order',ask,confirm,f"""<div class="container product"><div class="pdp"><div class="stack info"><h1>{ask}</h1><p>{confirm}</p><a href="{wa}">WhatsApp · {phone}</a><a href="mailto:{mail}">{mail}</a><a href="shipping.html">{t('Shipping & returns')} (EN)</a><hr><h2>{t('Trade')}</h2><p>10 / 30 / 100+ · {t('Seal kits')}</p><a href="assets/WholesalePilotCatalog.pdf">{t('Catalogue')} (PDF · EN)</a></div>{form}</div></div>""",hide=True)
     finder=translate(read('finder.tpl'))
     page('index',t('Seal kits')+' · Renault, Nissan & Dacia K9K / M9R',check+' '+confirm,f"""
     <section class="hero"><div class="container hero-inner"><div class="hero-copy">
@@ -104,7 +106,7 @@ for i,lang in enumerate(languages):
     <a class="kit card" href="vehicle-dacia-duster-ii-k9k-858.html#clips"><img loading="lazy" src="assets/clip.jpg" alt=""><div class="stack"><small class="mono">K9K 858</small><h3>Clips A–D</h3><p>Dacia Duster II</p><strong>EN →</strong></div></a></div></section>
     <div class="container catalog section-tight"><section class="card card-pad stack" id="upgrade"><span class="eyebrow">UPGRADE</span><h2>Duster II</h2><a href="vehicle-dacia-duster-ii-k9k-858.html#upgrade-parts">Cruise control · 2021+ (EN) →</a></section>
     <section class="card card-pad stack" id="how"><span class="eyebrow">Kulikage Parts</span><h2>Engineering</h2><a href="story.html">Our story &amp; field notes (EN) →</a><a href="product-equinox-intake.html">R&amp;D Lab · Chevrolet (EN) →</a></section>
-    <section class="card card-pad stack" id="trade"><span class="eyebrow">B2B</span><h2>{t('Trade')}</h2><a href="{order}?trade=1">10+ · {ask} →</a><a href="assets/WholesalePilotCatalog.pdf">{t('Catalogue')} (PDF · EN)</a></section></div>""",{'@context':'https://schema.org','@type':'Organization','name':'Kulikage Parts','legalName':'Kulicage Dynamics LLC','email':mail,'url':base,'telephone':'+14242445386'})
+    <section class="card card-pad stack" id="trade"><span class="eyebrow">B2B</span><h2>{t('Trade')}</h2><a href="{order}?trade=1">10+ · {ask} →</a><a href="assets/WholesalePilotCatalog.pdf">{t('Catalogue')} (PDF · EN)</a></section></div>""",{'@context':'https://schema.org','@type':'Organization','name':'Kulikage Parts','legalName':'Kulicage Dynamics LLC','email':mail,'url':base,'telephone':number})
 lang='en'
 words={r[0]:r[0] for r in rows}
 p=kits[0]
