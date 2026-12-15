@@ -22,7 +22,7 @@ def url(page,l):
 def path(page):return url(page,lang)
 def translate(s):
     return re.sub('|'.join(map(re.escape,sorted(words,key=len,reverse=True))),lambda m:words[m[0]],s)
-def page(name,title,desc,body,data=None,local=True,hide=False):
+def page(name,title,desc,body,data=None,local=True,hide=False,preview=photo):
     f=path(name)
     canonical=base+('' if f=='index.html' else f)
     links=''.join(f'<link rel="alternate" hreflang="{l}" href="{base+url(name,l) if l!="en" or name!="index" else base}">' for l in languages) if local else ''
@@ -42,10 +42,10 @@ def page(name,title,desc,body,data=None,local=True,hide=False):
 <title>{escape(title)} · Kulikage Parts</title><meta name="description" content="{escape(desc)}">
 <link rel="canonical" href="{canonical}">{links}{robots}
 <meta property="og:title" content="{escape(title)} · Kulikage Parts"><meta property="og:type" content="website">
-<meta property="og:url" content="{canonical}"><meta property="og:description" content="{escape(desc)}"><meta property="og:image" content="{base+photo}">
+<meta property="og:url" content="{canonical}"><meta property="og:description" content="{escape(desc)}"><meta property="og:image" content="{base+preview}">
 {schema}{header}
 <main data-miss="{t('No match. Ask us')}" data-thanks="{t('Thank you')}">{body}</main>
-{foot}<script defer src="assets/js/main.js?v=3"></script></body></html>''')
+{foot}<script defer src="assets/js/main.js?v=4"></script></body></html>''')
 def other(p):return 'product-'+('k9k-' if p['id']!='M9R' else '')+p['id'].lower()+'-seal-kit'
 def diagram(p):
     pic='assets/'+p['id']+'.jpg'
@@ -58,7 +58,7 @@ def diagram(p):
     <p>{t('Select a number to identify a seal in this kit.')}</p><div class="numbers">{buttons}</div>
     <output aria-live="polite" data-label="{t('Position')}">{p['sku']}</output><a href="{pic}" target="_blank" rel="noopener">{t('Enlarge diagram')} ↗</a></section>"""
 clips=['Pipe above valve cover','Throttle connection','Throttle body (2019+)','Lower intercooler pipe / turbo outlet']
-extra={'SET-K9K858':'K9K 858 · 5 + 4 clips',**{'CLIP-'+c:'K9K 858 · '+c+' · '+v for c,v in zip('ABCD',clips)},'CRUISE-DUSTER2':'Cruise control · Duster II 2021+','MIXED':'Mixed / multiple SKUs','CUSTOM':'Custom / other'}
+extra={'SET-K9K858':'K9K 858 · 5 + 4 clips',**{'CLIP-'+c:'K9K 858 · '+c+' · '+v for c,v in zip('ABCD',clips)},'MIXED':'Mixed / multiple SKUs','CUSTOM':'Custom / other'}
 for i,lang in enumerate(languages):
     words={r[0]:r[i] for r in rows}
     t=words.__getitem__
@@ -93,18 +93,43 @@ for i,lang in enumerate(languages):
         <label>{t('Quantity')} <input class="input" id="qty" type="number" min="1" value="1"></label>
         <div class="buy"><a class="btn btn-primary" data-order-link data-sku="{sku}" data-set-sku="SET-K9K858" href="{order}?sku={sku}">{ask}</a><a class="btn btn-dark" data-chat href="{wa}?text={sku}">WhatsApp</a></div>
         <p>{confirm}</p><a id="shipping" href="shipping.html">{t('Shipping & returns')} (EN) →</a></div></article></div></div>""",schema)
+    cruise_copy=[row.split('|')[i] for row in read('cruise.txt').splitlines()]
+    label,engine_label,short,installed,contents,parts,diesel,petrol,fit=cruise_copy
+    sku='CRUISE-DUSTER2'
+    slug='product-duster-cruise-control'
+    cover='assets/img/cruise-installed.webp'
+    kitpic='assets/img/cruise-kit.webp'
+    vehicle='Renault Duster · 2021–2024'
+    cars_json=escape(json.dumps(['Renault Duster','Dacia Duster II']))
+    options+=f'<option value="{sku}">{short} · Duster · {sku}</option>'
+    title=label+' · '+vehicle
+    schema={'@context':'https://schema.org','@type':'Product','name':title,'description':diesel+' '+petrol,'sku':sku,'brand':{'@type':'Brand','name':'Kulikage Parts'},'image':[base+cover,base+kitpic],'url':base+path(slug)}
+    page(slug,title,diesel+' '+petrol,f"""
+    <div class="container product"><a href="{home}#upgrade">← Upgrade</a>
+    <div class="pdp cruise">
+      <figure><a href="{cover}" target="_blank" rel="noopener"><img src="{cover}" width="958" height="984" alt="{installed}"></a><figcaption>{installed} ↗</figcaption></figure>
+      <article class="stack info"><span class="eyebrow">Upgrade / {sku}</span>
+      <h1>{label}</h1><h2>{vehicle}</h2><p class="chosen" data-cars="{cars_json}" hidden></p>
+      <p>{diesel}</p><p>{petrol}</p><a href="#contents">{contents} ↓</a>
+      <div class="card card-pad stack"><strong>{t('By request')}</strong><p>{fit}</p>
+      <label>{t('Quantity')} <input class="input" id="qty" type="number" min="1" value="1"></label>
+      <div class="buy"><a class="btn btn-primary" data-order-link data-sku="{sku}" href="{order}?sku={sku}">{ask}</a><a class="btn btn-dark" data-chat href="{wa}?text={sku}">WhatsApp</a></div>
+      <a href="shipping.html">{t('Shipping & returns')} (EN) →</a></div></article>
+    </div>
+    <section class="pdp cruise card card-pad" id="contents"><div class="stack"><span class="eyebrow">{sku}</span><h2>{contents}</h2><p>{parts}</p></div>
+    <figure><a href="{kitpic}" target="_blank" rel="noopener"><img loading="lazy" width="821" height="1106" src="{kitpic}" alt="{parts}"></a></figure></section></div>""",schema,preview=cover)
     options+=''.join(f'<option value="{k}">{v}</option>' for k,v in extra.items())
     form=translate(read('order.tpl')).replace('@OPTIONS',options).replace('data-ajax',f'data-ajax data-ok="{t("Thank you")} ✓"')
     page('order',ask,confirm,f"""<div class="container product"><div class="pdp"><div class="stack info"><h1>{ask}</h1><p>{confirm}</p><a href="{wa}">WhatsApp · {phone}</a><a href="mailto:{mail}">{mail}</a><a href="shipping.html">{t('Shipping & returns')} (EN)</a><hr><h2>{t('Trade')}</h2><p>10 / 30 / 100+ · {t('Seal kits')}</p><a href="assets/WholesalePilotCatalog.pdf">{t('Catalogue')} (PDF · EN)</a></div>{form}</div></div>""",hide=True)
-    finder=translate(read('finder.tpl'))
+    finder=translate(read('finder.tpl')).replace('>'+t('Engine')+'<','>'+engine_label+'<')
     page('index',t('Seal kits')+' · Renault, Nissan & Dacia K9K / M9R',check+' '+confirm,f"""
     <section class="hero"><div class="container hero-inner"><div class="hero-copy">
     <span class="eyebrow">Dacia / Renault / Nissan</span><h1>{heading}</h1><p>{check}</p>
-    <a href="#fix" class="feature"><img src="{photo}" alt="{t('Example of our seals')}"><span>{t('Seal kits')}<br><b>1.5 dCi · 2.0 dCi →</b></span></a></div>{finder}</div></section>
+    <a href="#fix" class="feature"><img src="{photo}" alt="{t('Example of our seals')}"><span>{t('Seal kits')}<br><b>1.5 dCi · 2.0 dCi →</b></span></a><div class="hero-links"><a class="to-upgrade" href="{path(slug)}">{short} · Renault Duster →</a></div></div>{finder}</div></section>
     <div class="stats container"><div><b>≈ 3 000</b>{t('Kits supplied')}</div><div><b>10+</b>{t('Countries')}</div><div><b>2018</b>{t('Since')}</div></div>
     <section class="container section-tight" id="fix"><span class="eyebrow">FIX / K9K + M9R</span><h2>{t('Seal kits')}</h2><div class="catalog">{cards}
     <a class="kit card" href="vehicle-dacia-duster-ii-k9k-858.html#clips"><img loading="lazy" src="assets/clip.jpg" alt=""><div class="stack"><small class="mono">K9K 858</small><h3>Clips A–D</h3><p>Dacia Duster II</p><strong>EN →</strong></div></a></div></section>
-    <div class="container catalog section-tight"><section class="card card-pad stack" id="upgrade"><span class="eyebrow">UPGRADE</span><h2>Duster II</h2><a href="vehicle-dacia-duster-ii-k9k-858.html#upgrade-parts">Cruise control · 2021+ (EN) →</a></section>
+    <div class="container catalog section-tight"><a class="card stack upgrade-tile" id="upgrade" data-upgrade="{sku}" data-cars="{cars_json}" data-engine="{short}" data-oem="DC2746" href="{path(slug)}"><img loading="lazy" src="{cover}" alt="{installed}"><div class="stack"><span class="eyebrow">UPGRADE</span><h2>{label} →</h2><p>{vehicle}</p><strong>{ask}</strong></div></a>
     <section class="card card-pad stack" id="how"><span class="eyebrow">Kulikage Parts</span><h2>Engineering</h2><a href="story.html">Our story &amp; field notes (EN) →</a><a href="product-equinox-intake.html">R&amp;D Lab · Chevrolet (EN) →</a></section>
     <section class="card card-pad stack" id="trade"><span class="eyebrow">B2B</span><h2>{t('Trade')}</h2><a href="{order}?trade=1">10+ · {ask} →</a><a href="assets/WholesalePilotCatalog.pdf">{t('Catalogue')} (PDF · EN)</a></section></div>""",{'@context':'https://schema.org','@type':'Organization','name':'Kulikage Parts','legalName':'Kulicage Dynamics LLC','email':mail,'url':base,'telephone':number})
 lang='en'
@@ -118,7 +143,7 @@ page('vehicle-dacia-duster-ii-k9k-858','Dacia Duster II · K9K 858','Compare cha
 <a class="part" href="{path(other(p))}?car=Dacia+Duster+II"><strong>5 seals · positions 1–5</strong>{p['sku']} →</a>
 <a class="part" href="order.html?sku=SET-K9K858&amp;car=Dacia+Duster+II"><strong>5 seals + 4 clips</strong>SET-K9K858 →</a>
 <section id="clips" class="stack"><h2>Retaining clips</h2><img src="assets/clip.jpg" alt="Example retaining clip" width="120"><p>Reference shape only. Letters identify clips in this list. Numbers in the drawing identify seals. Send a photo to check the clip shape and model year.</p>{clips_html}</section>
-<section id="upgrade-parts" class="card card-pad stack"><span class="eyebrow">Upgrade</span><h2>Cruise control · 2021+</h2><p>Activation with a diagnostic tool is required. Ask us to check compatibility and availability.</p><a href="order.html?sku=CRUISE-DUSTER2&amp;car=Dacia+Duster+II">CRUISE-DUSTER2 · Request details →</a></section></div></div></div>""",local=False)
+<section id="upgrade-parts" class="card card-pad stack"><span class="eyebrow">Upgrade</span><h2>Cruise control retrofit kit</h2><a href="product-duster-cruise-control.html?car=Dacia+Duster+II"><img class="cruise-thumb" src="{cover}" alt="Cruise control stalk installed in a Renault Duster"></a><p>Designed for Renault Duster 2021–2024. Please confirm Dacia compatibility before ordering.</p><a href="product-duster-cruise-control.html?car=Dacia+Duster+II">View kit and check fitment →</a></section></div></div></div>""",local=False)
 def article(slug,title,desc,content,hide=False):
     page(slug,title,desc,f'<article class="container prose stack product"><span class="eyebrow">Kulikage Parts / Charlotte, NC</span><h1>{title}</h1><p class="lead">{desc}</p>{content}</article>',local=False,hide=hide)
 article('shipping','Shipping, payment &amp; returns'.replace('&amp;','&'),'We ship from Charlotte, North Carolina. Request a delivered price before paying.',f"""

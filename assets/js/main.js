@@ -37,7 +37,7 @@
   // Search the same localized records that are rendered for non-JS visitors.
   if ($('#finder')) {
     const make = $('#f-make'), model = $('#f-model'), engine = $('#f-engine');
-    const kits = $all('[data-kit]');
+    const kits = $all('[data-kit], [data-upgrade]');
     const vehicles = kits.flatMap(link => JSON.parse(link.dataset.cars).map(full => ({
       full, make: full.split(' ')[0], model: full.slice(full.indexOf(' ')+1),
       engine: link.dataset.engine, link
@@ -65,7 +65,7 @@
     $('#oem-form').onsubmit = e => {
       e.preventDefault();
       const key = $('#oem-search').value.toUpperCase().replace(/[\s-]/g, '');
-      const hit = key && kits.find(a => [a.dataset.kit, ...a.dataset.oem.split(' ')].includes(key));
+      const hit = key && kits.find(a => [a.dataset.kit || a.dataset.upgrade, ...a.dataset.oem.split(' ')].some(code => code.replace(/-/g, '') === key));
       if (hit) return location.assign(hit.href);
       const help = document.createElement('a');
       help.textContent = $('main').dataset.miss + ' →';

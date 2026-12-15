@@ -29,3 +29,16 @@ for f,doc in pages.items():
             assert len(pdp.xpath('//@data-pin'))==2*len(next(k['points'] for k in kits if k['sku']==a.get('data-kit')))
     assert not any(x in Path(f).read_text() for x in ('[PRICE]','[SKU','[NUMBER]','DRAFT','[VERIFY]'))
 print(len(pages),'pages OK')
+for name,doc in pages.items():
+    if not name.endswith('index.html'):continue
+    tile,=doc.xpath('//a[@data-upgrade]')
+    target=pages[tile.get('href')]
+    sku=tile.get('data-upgrade')
+    assert target.xpath('//@data-sku')==[sku]
+    assert target.xpath('//@data-cars')==[tile.get('data-cars')]
+    assert target.xpath('//figure//img/@src')==['assets/img/cruise-installed.webp','assets/img/cruise-kit.webp']
+    schema=json.loads(target.xpath('//script[@type="application/ld+json"]/text()')[0])
+    assert schema['sku']==sku and 'offers' not in schema
+    assert schema['image'][0]==target.xpath('//meta[@property="og:image"]/@content')[0]
+    assert '14484516839' in target.xpath('//a[@data-chat]/@href')[0]
+print('Cruise pages OK')

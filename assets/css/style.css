@@ -427,3 +427,16 @@ summary {cursor:pointer}
 .feature:hover {color:white; border-color:#ffc68d}
 .langs a {min-width:32px;text-align:center}
 @media(max-width:380px){.langs{gap:4px}.kit{padding:12px}.header-inner{justify-content:space-between}}
+
+/* Duster retrofit */
+.upgrade-tile {text-decoration:none;overflow:hidden;gap:0}
+.upgrade-tile div {padding:22px}
+.upgrade-tile img,.cruise-thumb {width:100%;height:205px;object-fit:cover;object-position:50% 74%}
+.upgrade-tile strong {color:var(--accent)}
+.upgrade-tile:hover {border-color:var(--accent)}
+.cruise figure {margin:0}
+.cruise img {width:100%;height:auto;border-radius:14px}
+.cruise figcaption {font-size:14px;color:var(--muted);padding-top:8px}
+#contents {align-items:center}
+#contents img {max-height:450px;object-fit:contain}
+@media(max-width:760px){.cruise.pdp:has(.buy) .info {grid-row:auto}}
