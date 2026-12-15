@@ -440,3 +440,26 @@ summary {cursor:pointer}
 #contents {align-items:center}
 #contents img {max-height:450px;object-fit:contain}
 @media(max-width:760px){.cruise.pdp:has(.buy) .info {grid-row:auto}}
+
+/* English owner guides */
+.guide-banner {background:var(--graphite);color:white;padding:clamp(22px,4vw,44px);border-radius:18px}
+.guide-banner .eyebrow,.guide-banner a {color:#ffc68d}
+.guide-banner a:hover {text-decoration:underline}
+.guides h2 {font-size:24px}
+.guides .kit img {height:166px}
+.guide {font-size:17px;line-height:1.7;gap:18px}
+.guide .guide-img {width:100%;height:clamp(220px,30vw,340px);object-fit:contain;background:white;border-radius:14px}
+.guide h2 {margin:14px 0 0}
+.guide a:not(.btn) {color:#1747a1;text-underline-offset:3px}
+.guide aside,.guide dl,#estimate {background:white;border-radius:14px;padding:clamp(16px,3vw,28px);margin:0}
+.guide dt {font-weight:600}
+.guide dd {margin:4px 0 18px}
+.guide dd:last-child {margin-bottom:0}
+.guide #estimate {background:var(--graphite);color:white}
+#estimate .eyebrow,#estimate a {color:#ffc68d}
+#estimate p {color:white}
+#estimate output {font-size:21px;font-weight:600;line-height:1.4;background:#23303c;padding:16px;border-radius:10px}
+.fuel-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(155px,100%),1fr));gap:12px}
+.fuel-grid label {font-size:14px}
+.fuel-grid input {margin-top:5px;font-size:16px}
+@media(max-width:760px){.guides .kit {display:flex}.guides .kit img {height:140px}}

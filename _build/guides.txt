@@ -1,0 +1,58 @@
+seal-or-pipe|Repair decisions|When is a new intercooler seal enough?|A new ring can save a complete pipe assembly when the leak is at the joint and the connector is still sound.|assets/blue_seal_rings.jpg|index.html#finder-card|Find a seal kit
+<p>Imagine two Dusters with the same oily mark around the lower intercooler connection. One has a worn seal in an intact connector. The other has a cracked pipe end. A new ring can solve the first problem. The second car needs the damaged part repaired or replaced.</p>
+<h2>Three parts of the joint do different jobs</h2>
+<p>The pipe carries compressed air. The seal closes the gap between the two mating surfaces. The retaining clip keeps the connection together. A new seal cannot hold a loose pipe in place, and a new clip cannot close a gap left by a damaged ring.</p>
+<h2>What did the workshop find?</h2>
+<dl><dt>The joint leaks, but the pipe and retaining features are intact</dt><dd>A replacement seal is a reasonable option. You keep the serviceable pipe and replace only the worn component.</dd>
+<dt>The connector moves or the clip is damaged</dt><dd>Ask the workshop to check both the clip and the features it locks into. A new clip only helps if the connector can hold it.</dd>
+<dt>The hose is split or the intercooler itself leaks</dt><dd>Address that fault first. A ring at the pipe end cannot seal a split elsewhere.</dd></dl>
+<h2>How do you know the repair worked?</h2>
+<p>Ask the workshop to recheck the joint for leakage and compare boost under similar conditions. If the leak caused sluggish acceleration, normal response may return. Fuel use can also change, but a leak-free joint is the first result to verify.</p>
+<p><a href="diesel-fuel-savings.html">Compare fuel use before and after repair →</a></p>
+---
+oil-at-intercooler|Owner question|Why is there oil around my intercooler pipe?|Where the oil appears matters. A thin film inside a pipe and a wet trail outside a connector tell different stories.|assets/858.jpg|order.html?sku=CUSTOM|Ask about a connection
+<p>An owner contacted us about oil in the intercooler pipes. Before recommending a kit, we asked for a photo of the affected area and the exact fault code. The first question was where the oil had collected.</p>
+<h2>A thin film inside</h2>
+<p>Crankcase ventilation can carry a small amount of oil mist into the intake. Some of it settles on the inside of the pipes. A light film alone does not establish that the turbocharger has failed or that a seal needs replacing.</p>
+<h2>A wet ring outside</h2>
+<p>Air escaping at a connector can carry fine droplets with it. Dust sticks to the wet area and highlights the joint. Oil can also travel down from above. A close-up shows the mark, while a wider photo helps identify where the trail starts.</p>
+<aside><strong>What a seal can change</strong><p>Replacing a leaking seal can stop air and mist escaping at that connection. Oil mist can still pass through the inside of a properly sealed pipe.</p></aside>
+<h2>When to look further</h2>
+<p>Pooling oil, a falling oil level or persistent exhaust smoke calls for a workshop diagnosis. Ask the technician to investigate the source of the oil as well as the air path. If the vehicle also reports low boost, <a href="p0299-underboost.html">read the P0299 guide</a>.</p>
+---
+p0299-underboost|Diagnosis|P0299 on a diesel engine: where is the boost going?|A low-boost code tells you what the engine controller detected. Finding the cause takes a separate check.|assets/646.jpg|index.html#fix|Compare engine diagrams
+<p>Some owners first notice a loss of pulling power on a familiar hill. The car may feel normal around town. Under greater load, a leak in the charge-air path can become more apparent.</p>
+<h2>What the code means</h2>
+<p>P0299 indicates underboost. The engine controller expected more boost than it detected under the relevant operating conditions. A leak between the turbocharger and intake is one explanation. Boost control or pressure sensing can also be involved.</p>
+<h2>Before authorising a replacement</h2>
+<p>Keep the complete fault report and note when the symptom appeared. Ask the workshop whether the requested and actual boost readings differed, and whether it found a leak at a particular connection, hose or intercooler.</p>
+<p>If a joint leaks, <a href="seal-or-pipe.html">check which part of the joint needs attention</a>. If the air path is tight, further diagnosis of control and sensing is more useful than ordering seals on the strength of the code alone.</p>
+<h2>After the repair</h2>
+<p>A cleared warning light only tells you the light is off. Ask whether the original symptom returned under comparable load and whether the measured boost now follows the requested value.</p>
+<p class="small-note">Further reading · <a href="https://www.garrettmotion.com/turbo-replacement/turbo-diagnostics/">Garrett turbocharger diagnostic guide</a></p>
+---
+diesel-fuel-savings|Fuel &amp; emissions|Can replacing intercooler seals save diesel?|A confirmed boost leak can affect fuel use. Use your own driving records to see what changed after the repair.|assets/blue_seal_rings.jpg|index.html#finder-card|Check engine fitment
+<p>A leaking connection lets some of the air compressed by the turbo escape. Repairing it can restore the air supply the engine expects under load. If the system was already tight, replacing healthy rings offers no clear reason to expect lower consumption.</p>
+<h2>Compare the same car on similar trips</h2>
+<p>A Duster’s published fuel figure and another driver’s average cannot tell you what a repair saved. Instead, record litres added and kilometres travelled over several full tanks on each side of the repair. Divide total litres by total kilometres and multiply by 100 for each period.</p>
+<p>Try to match the route, load, weather and driving speed. A shift from short winter trips to longer summer journeys can change the result even if the vehicle is untouched.</p>
+<section id="estimate" class="stack"><span class="eyebrow">Diesel calculator</span><h2>What does the difference add up to?</h2>
+<p>Replace the sample values with your figures. The estimate assumes the difference lasts for a full year. Your inputs stay in this browser.</p>
+<div class="fuel-grid"><label>Annual km<input class="input" type="number" min="0" max="1000000" step="any" value="15000" required></label><label>Before · L/100 km<input class="input" type="number" min="0.01" max="100" step="any" value="6.4" required></label><label>After · L/100 km<input class="input" type="number" min="0" max="100" step="any" value="6.1" required></label></div>
+<output aria-live="polite">45 L less diesel · about 121 kg less tailpipe CO₂ per year</output>
+<small>Annual litres = distance × (before − after) ÷ 100. We use approximately 2.69 kg of CO₂ per litre of diesel, based on the <a href="https://www.eia.gov/environment/emissions/co2_vol_mass.php">US EIA combustion factor</a> of 10.19 kg per US gallon. This comparison excludes fuel production and cannot isolate the effect of a single repair.</small></section>
+<h2>Where did the 15% figure come from?</h2>
+<p>Our 2025 post used an improvement of up to 15% reported by customers. We have no controlled trial establishing a typical saving. A vehicle with a minor leak may show little or no measurable change.</p>
+<aside><strong>How we calculated the original example</strong><p>At 15,000 km and 6.4 L/100 km, one vehicle uses 960 litres a year. At an assumed 15% reduction, the difference would be 144 litres. Applying that same assumption to 2,000 vehicles gives 288,000 litres a year. This was a scenario. We did not measure fuel use across that fleet.</p></aside>
+<p><a href="https://www.instagram.com/p/DMc5QyqMpEO/" rel="noopener noreferrer">View the original Instagram post ↗</a></p>
+<script defer src="assets/js/fuel.js"></script>
+---
+duster-cruise-guide|Duster upgrades|Will a cruise control retrofit work on my Duster?|Two cars can have the same steering column and different requirements for cruise control activation.|assets/img/cruise-installed.webp|product-duster-cruise-control.html|View the retrofit kit
+<p>The photo shows the additional control below the left steering-column stalk. It answers a practical question about where the controls sit. The next question is whether the vehicle electronics support the retrofit.</p>
+<h2>Diesel and petrol versions</h2>
+<p>The Kulikage kit was developed for the diesel Renault Duster in the 2021–2024 range. A workshop must also activate the function in software. Fitting the stalk alone does not complete the job.</p>
+<p>Some petrol versions can use the kit, but activation and button behaviour can differ. For a Dacia Duster, another model year or a vehicle imported from a different market, ask for an individual check before buying.</p>
+<h2>What to send with your enquiry</h2>
+<p>Include the model year, country of original sale, engine and transmission. A photo of the existing steering-column controls helps us compare layouts. Leave personal documents and registration details out of the photo.</p>
+<h2>What to ask your installer</h2>
+<p>Confirm that the quote covers compatibility checks, installation, activation and a functional check including cancellation. Arrange a professional inspection if the controls behave unexpectedly.</p>

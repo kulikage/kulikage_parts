@@ -32,7 +32,7 @@ def page(name,title,desc,body,data=None,local=True,hide=False,preview=photo):
     foot=f"""<footer class="site-footer"><div class="container footer-grid">
     <div><strong class="footer-brand">Kulikage Parts</strong>Kulicage Dynamics LLC<br>Charlotte, NC, USA<a href="mailto:{mail}">{mail}</a><a href="{wa}">WhatsApp {phone}</a></div>
     <div><strong>{t('Catalogue')}</strong><a href="{path('index')}#fix">{t('Seal kits')}</a><a href="{path('order')}?trade=1">{t('Trade')}</a><a href="assets/WholesalePilotCatalog.pdf">PDF · {t('Catalogue')} (EN)</a></div>
-    <div><strong>Support · EN</strong><a href="shipping.html">{t('Shipping & returns')}</a><a href="story.html">Our story &amp; field notes</a><a href="product-equinox-intake.html">R&amp;D Lab</a><a href="privacy.html">Privacy</a></div></div></footer>"""
+    <div><strong>Support · EN</strong><a href="guides.html">Owner guides</a><a href="shipping.html">{t('Shipping & returns')}</a><a href="story.html">Our story &amp; field notes</a><a href="product-equinox-intake.html">R&amp;D Lab</a><a href="privacy.html">Privacy</a></div></div></footer>"""
     schema=json.dumps(data,ensure_ascii=False) if data else ''
     if schema:schema=f'<script type="application/ld+json">{schema}</script>'
     if not hide:urls.append(canonical)
@@ -88,7 +88,7 @@ for i,lang in enumerate(languages):
         page(name,title,detail,f"""<div class="container product"><a href="{home}#fix">← {t('Seal kits')}</a>
         <div class="pdp"><div class="stack">{pins}<details class="card card-pad"><summary>{t('Example of our seals')}</summary><img class="sample" loading="lazy" src="{photo}" alt="{t('Example of our seals')}"></details></div>
         <article class="stack info"><span class="eyebrow">FIX / {sku}</span><h1>{title}</h1><h2>{count}</h2><p class="chosen" data-cars="{escape(json.dumps(p['cars']))}" hidden></p>
-        <p>{cars}</p><p class="mono">{'OEM · '+oem if oem else ''}</p><p>{check}</p>
+        <p>{cars}</p><p class="mono">{'OEM · '+oem if oem else ''}</p><p>{check}</p><a href="seal-or-pipe.html" lang="en">When is a new seal enough? (EN) →</a><a href="diesel-fuel-savings.html#estimate" lang="en">Fuel &amp; CO₂ calculator (EN) →</a>
         <div class="card card-pad stack"><strong>{t('By request')}</strong>{addon}
         <label>{t('Quantity')} <input class="input" id="qty" type="number" min="1" value="1"></label>
         <div class="buy"><a class="btn btn-primary" data-order-link data-sku="{sku}" data-set-sku="SET-K9K858" href="{order}?sku={sku}">{ask}</a><a class="btn btn-dark" data-chat href="{wa}?text={sku}">WhatsApp</a></div>
@@ -110,7 +110,7 @@ for i,lang in enumerate(languages):
       <figure><a href="{cover}" target="_blank" rel="noopener"><img src="{cover}" width="958" height="984" alt="{installed}"></a><figcaption>{installed} ↗</figcaption></figure>
       <article class="stack info"><span class="eyebrow">Upgrade / {sku}</span>
       <h1>{label}</h1><h2>{vehicle}</h2><p class="chosen" data-cars="{cars_json}" hidden></p>
-      <p>{diesel}</p><p>{petrol}</p><a href="#contents">{contents} ↓</a>
+      <p>{diesel}</p><p>{petrol}</p><a href="duster-cruise-guide.html" lang="en">Cruise control fitment guide (EN) →</a><a href="#contents">{contents} ↓</a>
       <div class="card card-pad stack"><strong>{t('By request')}</strong><p>{fit}</p>
       <label>{t('Quantity')} <input class="input" id="qty" type="number" min="1" value="1"></label>
       <div class="buy"><a class="btn btn-primary" data-order-link data-sku="{sku}" href="{order}?sku={sku}">{ask}</a><a class="btn btn-dark" data-chat href="{wa}?text={sku}">WhatsApp</a></div>
@@ -130,8 +130,9 @@ for i,lang in enumerate(languages):
     <section class="container section-tight" id="fix"><span class="eyebrow">FIX / K9K + M9R</span><h2>{t('Seal kits')}</h2><div class="catalog">{cards}
     <a class="kit card" href="vehicle-dacia-duster-ii-k9k-858.html#clips"><img loading="lazy" src="assets/clip.jpg" alt=""><div class="stack"><small class="mono">K9K 858</small><h3>Clips A–D</h3><p>Dacia Duster II</p><strong>EN →</strong></div></a></div></section>
     <div class="container catalog section-tight"><a class="card stack upgrade-tile" id="upgrade" data-upgrade="{sku}" data-cars="{cars_json}" data-engine="{short}" data-oem="DC2746" href="{path(slug)}"><img loading="lazy" src="{cover}" alt="{installed}"><div class="stack"><span class="eyebrow">UPGRADE</span><h2>{label} →</h2><p>{vehicle}</p><strong>{ask}</strong></div></a>
-    <section class="card card-pad stack" id="how"><span class="eyebrow">Kulikage Parts</span><h2>Engineering</h2><a href="story.html">Our story &amp; field notes (EN) →</a><a href="product-equinox-intake.html">R&amp;D Lab · Chevrolet (EN) →</a></section>
-    <section class="card card-pad stack" id="trade"><span class="eyebrow">B2B</span><h2>{t('Trade')}</h2><a href="{order}?trade=1">10+ · {ask} →</a><a href="assets/WholesalePilotCatalog.pdf">{t('Catalogue')} (PDF · EN)</a></section></div>""",{'@context':'https://schema.org','@type':'Organization','name':'Kulikage Parts','legalName':'Kulicage Dynamics LLC','email':mail,'url':base,'telephone':number})
+    <section class="card card-pad stack" id="how"><span class="eyebrow">Kulikage Parts</span><h2>Engineering</h2><a href="guides.html">Owner guides (EN) →</a><a href="story.html">Our story &amp; field notes (EN) →</a><a href="product-equinox-intake.html">R&amp;D Lab · Chevrolet (EN) →</a></section>
+    <section class="card card-pad stack" id="trade"><span class="eyebrow">B2B</span><h2>{t('Trade')}</h2><a href="{order}?trade=1">10+ · {ask} →</a><a href="assets/WholesalePilotCatalog.pdf">{t('Catalogue')} (PDF · EN)</a></section></div>
+    <section class="container section-tight" lang="en"><div class="guide-banner stack"><span class="eyebrow">Owner guides · English</span><h2>What changes after a boost leak repair?</h2><p>Find out when a seal can save a pipe assembly and compare diesel use before and after a repair.</p><div class="hero-links"><a href="seal-or-pipe.html">Seal or pipe? →</a><a href="diesel-fuel-savings.html#estimate">Fuel &amp; CO₂ calculator →</a><a href="guides.html">All guides →</a></div></div></section>""",{'@context':'https://schema.org','@type':'Organization','name':'Kulikage Parts','legalName':'Kulicage Dynamics LLC','email':mail,'url':base,'telephone':number})
 lang='en'
 words={r[0]:r[0] for r in rows}
 p=kits[0]
@@ -168,5 +169,20 @@ article('product-equinox-intake','R&D Lab · Chevrolet intake','An exploratory i
 <h2>Scope</h2><p>Equinox 1.5T (LYX) and 2.0T (LTG) are separate study candidates. The 2021 Blazer is a possible future application. Commercial work is on hold. No release date, emissions approval or performance gain is claimed.</p><a href="index.html#fix">Browse seal kits →</a>""")
 article('404','Page not found','The requested page could not be found.','<a href="https://kulikage.parts/">Find parts by engine or part number →</a>',True)
 Path('404.html').write_text(Path('404.html').read_text().replace('<head>','<head><base href="/">'))
+
+guide_cards=[]
+for index,entry in enumerate(read('guides.txt').strip().split('\n---\n'),1):
+    fields,copy=entry.split('\n',1)
+    slug,topic,title,lead,image,link,action=fields.split('|')
+    guide_cards.append(f"""<a class="kit card" href="{slug}.html"><img src="{image}" alt="" loading="lazy"><div class="stack"><span class="eyebrow">{index:02} / {topic}</span><h2>{escape(title)}</h2><p>{escape(lead)}</p><strong>Read guide →</strong></div></a>""")
+    schema={'@context':'https://schema.org','@type':'Article','headline':title,'description':lead,'inLanguage':'en','author':{'@type':'Organization','name':'Kulikage Parts'},'image':base+image,'url':base+slug+'.html'}
+    page(slug,title,lead,f"""<article class="container prose stack product guide"><a href="guides.html">← Owner guides</a>
+    <span class="eyebrow">{topic}</span><h1>{escape(title)}</h1><p class="lead">{escape(lead)}</p>
+    <img class="guide-img" alt="" src="{image}">{copy}
+    <a class="btn btn-primary" href="{link}">{action} →</a><a href="guides.html">Browse all guides →</a></article>""",schema,local=False,preview=image)
+page('guides','Owner guides','Intercooler seals, oil mist, underboost, diesel consumption and Duster cruise control.',
+    f"""<section class="container product"><span class="eyebrow">Kulikage Parts / Field notes</span><h1>Owner guides</h1><p class="lead">Start with the symptom you see or the upgrade you’re considering.</p>
+    <div class="catalog guides">{''.join(guide_cards)}</div></section>""",local=False)
+
 Path('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>')
 Path('robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n')
