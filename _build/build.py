@@ -30,7 +30,7 @@ def page(name,title,desc,body,data=None,local=True,hide=False,preview=photo):
     header=translate(read('header.tpl')).replace('href="#','href="index.html#').replace('index.html',path('index')).replace('order.html',path('order')).replace('@LANGS',langs)
     if name!='order': header=re.sub('<label class="sr-only" for="region".*?</select>','',header,flags=re.S)
     foot=f"""<footer class="site-footer"><div class="container footer-grid">
-    <div><strong class="footer-brand">Kulikage Parts</strong>Kulicage Dynamics LLC<br>Charlotte, NC, USA<a href="mailto:{mail}">{mail}</a><a href="{wa}">WhatsApp {phone}</a></div>
+    <div><img class="footer-brand" src="assets/img/kulikage-parts.svg" width="180" height="24" alt="Kulikage Parts">Kulicage Dynamics LLC<br>Charlotte, NC, USA<a href="mailto:{mail}">{mail}</a><a href="{wa}">WhatsApp {phone}</a></div>
     <div><strong>{t('Catalogue')}</strong><a href="{path('index')}#fix">{t('Seal kits')}</a><a href="{path('order')}?trade=1">{t('Trade')}</a><a href="assets/WholesalePilotCatalog.pdf">PDF · {t('Catalogue')} (EN)</a></div>
     <div><strong>Support · EN</strong><a href="guides.html">Owner guides</a><a href="shipping.html">{t('Shipping & returns')}</a><a href="story.html">Our story &amp; field notes</a><a href="product-equinox-intake.html">R&amp;D Lab</a><a href="privacy.html">Privacy</a></div></div></footer>"""
     schema=json.dumps(data,ensure_ascii=False) if data else ''
